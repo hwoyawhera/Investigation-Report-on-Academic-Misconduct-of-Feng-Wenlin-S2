@@ -1,4 +1,4 @@
-# 冯文林署名论文的图文与计算问题（S2）
+# 冯文林署名论文疑似学术不端的图文与计算问题（S2）
 
 *Reporting and Calculation Discrepancies in Publications by Wenlin Feng*
 
@@ -175,7 +175,3 @@ Table 1 的 ¹S₀ 计算值与实验值分别为 46649 和 22831 cm⁻¹，复�
 
 - *Experimental and theoretical spectroscopic study of praseodymium(III) doped strontium aluminate phosphors* · Wenlin Feng（通讯作者）  
   [DOI 10.1016/j.jallcom.2014.12.140](https://doi.org/10.1016/j.jallcom.2014.12.140) · [全文 PDF](materials/18/Article.pdf)
-
-## 核查资料说明
-
-各项的资料目录与报告编号一致，收录已取得的论文和对应附件。标注为“PDF 查看版”的文件是供阅读和对照的补充材料副本。引用具体问题时，可同时注明 DOI、原文图表号及报告页码。
